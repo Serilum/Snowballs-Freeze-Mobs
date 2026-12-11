@@ -1,6 +1,6 @@
 package com.serilum.snowballsfreezemobs.events;
 
-import com.natamus.collective.functions.EntityFunctions;
+import com.serilum.collective.functions.EntityFunctions;
 import com.serilum.snowballsfreezemobs.config.ConfigHandler;
 import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.effect.MobEffects;

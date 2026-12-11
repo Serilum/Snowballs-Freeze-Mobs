@@ -1,6 +1,6 @@
 package com.serilum.snowballsfreezemobs.config;
 
-import com.natamus.collective.config.DuskConfig;
+import com.serilum.collective.config.DuskConfig;
 import com.serilum.snowballsfreezemobs.util.Reference;
 
 import java.util.Arrays;

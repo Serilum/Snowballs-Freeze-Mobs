@@ -1,7 +1,7 @@
 package com.serilum.snowballsfreezemobs;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.snowballsfreezemobs.neoforge.config.IntegrateNeoForgeConfig;
 import com.serilum.snowballsfreezemobs.neoforge.events.NeoForgeSnowEvent;
 import com.serilum.snowballsfreezemobs.util.Reference;
